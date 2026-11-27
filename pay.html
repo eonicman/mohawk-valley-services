@@ -65,7 +65,7 @@
   </div>
 
   <div class="contact">
-    Questions? <a href="tel:8552724773">Call (855) ARIA-773</a> &bull; <a href="/contact">Text Us</a>
+    Questions? <a href="tel:8552724773">Call (855) 272-4773</a> &bull; <a href="/contact">Text Us</a>
   </div>
 
   <p style="color: #888; text-align: center; margin-top: 1rem; font-size: .85rem;">
@@ -100,7 +100,7 @@ async function startCheckout(btn) {
       throw new Error(data.message || 'Checkout could not be started');
     }
   } catch (e) {
-    errEl.textContent = e.message || 'Something went wrong — please try again or call (855) ARIA-773.';
+    errEl.textContent = e.message || 'Something went wrong — please try again or call (855) 272-4773.';
     errEl.style.display = 'block';
     btn.textContent = originalText;
   }
